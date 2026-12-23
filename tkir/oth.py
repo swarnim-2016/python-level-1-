@@ -1,0 +1,27 @@
+from tkinter import*
+win=Tk()
+win.geometry("500x400")
+l1=Label(win,text="enter the hours",font=("arial",10,"bold"))
+l2=Label(win,text="enter the minuts",font=("arial",10,"bold"))
+l1.pack()
+def minhs():
+    hours=int(e1.get())
+    minuts=int(e2.get())
+    min=hours*60+minuts
+    sec=min*60
+    print(min)
+    print(sec)
+    l3.config(text=f"minuts{min}")
+    l4.config(text=f"seconds{sec}")
+e1=Entry(win)
+e1.pack()
+l2.pack()
+e2=Entry(win)
+e2.pack()
+b1=Button(win,text="find the minuts and seconds of the trip",command=minhs )
+b1.pack()
+l3=Label(win,text="the minuts will apper here",font=("arial",10,"bold"))
+l3.pack()
+l4=Label(win,text="the number of seconds will apper here")
+l4.pack()
+win.mainloop()
